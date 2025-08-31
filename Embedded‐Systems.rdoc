@@ -1,0 +1,18 @@
+Welcome to the Embedded-Systems wiki!
+
+Difference between Microcontrollers and Microprocessors?
+
+Microcontrollers - Compact, portable, all-in-one chip, tailored firmware
+
+Firmware - A Software tightly coupled to the hardware, allows low level control of the hardware resources
+Embedded Systems - Resource constrained devices
+SFR(Special Function Registers) - Memory mapped registers - peripherals, UART are available as addresses
+
+Microprocessors - Full-scale processors for compute heavy tasks
+
+Boards:
+
+Softwares:
+CircuitPython
+Mic= roPython
+
