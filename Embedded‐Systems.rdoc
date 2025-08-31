@@ -1,6 +1,6 @@
 Welcome to the Embedded-Systems wiki!
 
-Know the difference between a Microcontroller and Microprocessor?
+Know the difference between a Microcontroller, Microprocessor, System on Chip (SoC) and what is an Embedded system.
 
 Microcontrollers - Compact, portable, all-in-one chip, tailored firmware
 
