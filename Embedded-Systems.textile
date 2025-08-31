@@ -1,15 +1,17 @@
-Welcome to the world of Embedded-Systems!
+Welcome to the world of Embedded Systems!
 
-Know the differences between a Microcontroller, Microprocessor, System on Chip (SoC) and what is an Embedded system.
+Know the differences between a Microprocessor, Microcontroller, System on Chip (SoC) and what is an Embedded system.
 ----in terms of architecture, form-factor, system resources, complexity, ease of programming, applications----
 
 Firmware, Software & Assembly
+OS for Microcontrollers
+WSL
 
 Microcontrollers - Compact, portable, all-in-one chip
 
 Firmware - A Software that is tightly coupled to the hardware, allows low level control of the hardware resources
 Embedded Systems - Resource constrained devices
-SFR(Special Function Registers) - Memory mapped registers - peripherals, UART are available as addresses
+
 
 Microprocessors - Full-scale processors for compute heavy tasks such as personal computers, servers
 
@@ -24,11 +26,21 @@ Hobbyist boards:
 Arduino Uno
 
 Software:
+C, C++, Java?
 Circuit Python
 Micro Python
 
 In Terms of AI/ML:
 uC as Edge devices
 uP as Core
+
+ROM, RAM, Flash, External:
+Registers
+SFR(Special Function Registers) - Memory mapped registers - peripherals, UART are available as addresses
+
+Protocols - Wired and Wireless:
+BLE, Cellular, RF, IR, Wi-Fi
+
+Debugging & troubleshooting:
 
 
