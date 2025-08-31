@@ -1,6 +1,6 @@
 Welcome to the Embedded-Systems wiki!
 
-Difference between Microcontrollers and Microprocessors?
+Know the difference between a Microcontroller and Microprocessor?
 
 Microcontrollers - Compact, portable, all-in-one chip, tailored firmware
 
